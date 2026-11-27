@@ -6,6 +6,7 @@ tags:
   - MemoryHierarchy
   - Cache
   - CacheMemory
+  - Cache-Coherence
 ---
 ## Cache Coherence Method
 In the previous post, we explored [[An At-a-Glance Guide to Memory Hierarchy|Memory Hierarchy]] and learned how caches allow us to access data more quickly.
